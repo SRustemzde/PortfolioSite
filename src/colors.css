@@ -1,0 +1,46 @@
+/* Minimalist Soft Theme Color Palette */
+:root {
+  /* Main Colors */
+  --navy-blue: #14213D;
+  --purple: #5C2A9D;
+  --lavender: #CDB4DB;
+  
+  /* Accent Colors */
+  --gold: #FCA311;
+  --pink: #FF6F91;
+  
+  /* Background Colors */
+  --night-blue: #1B263B;
+  --smoke-gray: #2E2E3A;
+  
+  /* Text Colors */
+  --primary-text: #FFFFFF;
+  --secondary-text: #CDB4DB;
+  --accent-text: #FCA311;
+  --muted-text: rgba(255, 255, 255, 0.7);
+  --dark-text: #14213D;
+  
+  /* Soft Gradient Combinations */
+  --main-gradient: linear-gradient(135deg, #14213D 0%, #5C2A9D 100%);
+  --soft-gradient: linear-gradient(135deg, #5C2A9D 0%, #CDB4DB 100%);
+  --accent-gradient: linear-gradient(135deg, #FCA311 0%, #FF6F91 100%);
+  --background-gradient: linear-gradient(135deg, #1B263B 0%, #2E2E3A 100%);
+  
+  /* Shadow Colors */
+  --gold-shadow: rgba(252, 163, 17, 0.3);
+  --pink-shadow: rgba(255, 111, 145, 0.3);
+  --purple-shadow: rgba(92, 42, 157, 0.3);
+  --navy-shadow: rgba(20, 33, 61, 0.3);
+  
+  /* Sunset Colors (for Hero section) */
+  --sunset-orange: #FF6B35;
+  --sunset-pink: #FF8E9E;
+  --sunset-purple: #8B5A83;
+  --sunset-gold: #FFD23F;
+  --sunset-coral: #FF9F7A;
+  --deep-navy: #1A1B3A;
+  --sunset-gradient: linear-gradient(135deg, #FF6B35 0%, #FF8E9E 50%, #8B5A83 100%);
+  --twilight-gradient: linear-gradient(135deg, #1A1B3A 0%, #2D1B4E 50%, #3C2A5C 100%);
+  --warm-gradient: linear-gradient(135deg, #FFD23F 0%, #FF9F7A 50%, #FF6B35 100%);
+  --sunset-shadow: rgba(255, 107, 53, 0.3);
+}
